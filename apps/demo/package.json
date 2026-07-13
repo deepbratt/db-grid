@@ -5,8 +5,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5173",
-    "build": "tsc -p tsconfig.json && vite build",
+    "dev": "node init && vite --port 5173",
+    "build": "node init && tsc -p tsconfig.json && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
