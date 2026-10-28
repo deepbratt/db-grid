@@ -1,7 +1,7 @@
 {
   "name": "@deepbratt55/db-grid",
   "version": "1.0.0",
-  "description": "Excel-like React data grid — formulas, clipboard, fill handle, sparklines, grouping, pivot, tree data, Excel export, SSRM. AG Grid–class UX. MIT.",
+  "description": "Excel-like React data grid \u2014 formulas, clipboard, fill handle, sparklines, grouping, pivot, tree data, Excel export, SSRM. AG Grid\u2013class UX. MIT.",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -22,9 +22,9 @@
     "**/*.css"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json && node ../../scripts/copy-grid-css.mjs",
+    "build": "node init && tsc -p tsconfig.build.json && node ../../scripts/copy-grid-css.mjs",
     "prepublishOnly": "npm run build",
-    "dev": "tsc -p tsconfig.build.json --watch"
+    "dev": "node init && tsc -p tsconfig.build.json --watch"
   },
   "publishConfig": {
     "access": "public"
